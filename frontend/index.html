@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080d18">
+<title>TI Downloader</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="#"><b>TI</b> Downloader</a><span class="online">● Simple. Fast. Clear.</span></header>
+<main>
+<div class="eyebrow">✦ YOUR VIDEO TOOLKIT</div>
+<h1>Bring your videos<br><span>within reach.</span></h1>
+<p class="sub">Paste a supported public video link. Preview it, choose a quality, and download.</p>
+<section class="panel">
+<div class="urlrow"><input id="url" type="url" placeholder="Paste video link here…" autocomplete="url"><button id="inspectBtn">Inspect link →</button></div>
+<div class="hint"><span>HTTPS links only</span><span>Supported public sources only</span></div>
+</section>
+<div id="status" role="status" aria-live="polite"></div>
+<section id="result" class="result hidden">
+<div class="preview"><img id="thumb" alt="Video thumbnail"><div><span id="duration"></span> · <span id="uploader"></span></div></div>
+<div class="details"><small>VIDEO FOUND</small><h2 id="videoTitle"></h2><label for="quality">Video quality</label><select id="quality"><option value="best">Best available</option></select><label for="kind">Download type</label><select id="kind"><option value="video">Video (MP4)</option><option value="audio">Audio (MP3)</option></select><button id="downloadBtn" class="wide">Download file ↓</button></div>
+</section>
+<section class="features"><div><b>◈ Quality choices</b><small>Choose from available resolutions.</small></div><div><b>⌁ Clean output</b><small>Audio and video combined when supported.</small></div><div><b>⌫ Temporary files</b><small>Downloads are not kept as a library.</small></div></section>
+<p class="legal">Only download content you own or are authorized to save. TI does not bypass DRM, paywalls, or access controls.</p>
+</main><footer>© 2026 TI Downloader <span>Built for a simpler download workflow.</span></footer>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
