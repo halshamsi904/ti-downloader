@@ -1,4 +1,4 @@
-// Set this to the deployed FastAPI backend URL before publishing.
+// Production API hosted separately from the Netlify frontend.
 window.TI_CONFIG = {
-  API_BASE: "http://localhost:8000"
+  API_BASE: "https://ti-downloader-api.onrender.com"
 };
